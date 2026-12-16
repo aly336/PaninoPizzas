@@ -1,0 +1,25 @@
+{
+  "name": "panino-pizzas",
+  "version": "1.0.0",
+  "description": "Site local do Panino Pizzas (Lago Azul, Ibirité/MG) — prévia para aprovação, não publicado.",
+  "private": true,
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "preview": "node scripts/serve.js",
+    "check": "node scripts/check-menu.js",
+    "assets": "node scripts/build-assets.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "dependencies": {
+    "@fontsource-variable/fraunces": "^5.3.2",
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@fontsource/cormorant-garamond": "^5.3.1",
+    "sharp": "^0.35.6"
+  }
+}
